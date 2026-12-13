@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    background: #140b07;
+    color: #f4dfbe;
+    font-family: 'Special Elite', Georgia, serif;
+    overflow: hidden;
+    user-select: none;
+  }
+}
+
+.font-western {
+  font-family: 'Rye', Georgia, serif;
+}
+
+.font-comic {
+  font-family: 'Bangers', Impact, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.brass-panel {
+  background: linear-gradient(165deg, #2d1b11 0%, #1c100a 100%);
+  border: 2px solid #c98e3e;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 220, 140, 0.25),
+    0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+.wanted-poster {
+  background: radial-gradient(circle at 50% 30%, #f3dfb6 0%, #dfc088 70%, #c49b5c 100%);
+  color: #2c180c;
+  border: 4px solid #4a2812;
+  box-shadow:
+    inset 0 0 28px rgba(90, 48, 16, 0.45),
+    0 14px 36px rgba(0, 0, 0, 0.8);
+}
+
+@keyframes emberFloat {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(-160px) translateX(28px) scale(0.4);
+    opacity: 0;
+  }
+}
+
+.ember-mote {
+  animation-name: emberFloat;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
